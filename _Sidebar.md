@@ -8,4 +8,5 @@
 - [External Tools](External-Tools)
 - [Troubleshooting](Troubleshooting)
 - [Developer Guide](Developer-Guide)
+- [Roadmap](Roadmap)
 - [راهنمای فارسی](Persian-Guide)

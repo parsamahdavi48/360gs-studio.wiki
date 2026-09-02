@@ -11,6 +11,7 @@
 - [External tools](External-Tools)
 - [Troubleshooting](Troubleshooting)
 - [Developer guide](Developer-Guide)
+- [Roadmap](Roadmap)
 - [راهنمای فارسی](Persian-Guide)
 
 ## Current release status
